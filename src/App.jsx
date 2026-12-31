@@ -171,7 +171,7 @@ function App() {
                 <div className="project-heading"><div><span className="project-type">{project.type}</span><h3>{project.name}</h3></div><span className={`status-pill ${project.status === 'In progress' || project.status === 'In development' ? 'status-active' : ''}`}>{project.status}</span></div>
                 <p>{project.description}</p>
                 <div className="project-impact"><CheckCircle2 size={15} />{project.impact}</div>
-                <div className="tech-tags">{project.stack.map(t => <span key={t}>{t}</span>)}</div>
+                <div className=""flex flex-wrap gap-2">{project.stack.map((t) =>( <span key={t} className="rounded-fall border px-3 py-1 text-sm">{t}</span>))}</div>
               </div>
               <a className="project-link" href={project.github} target="_blank" rel="noreferrer" aria-label={`Open GitHub for ${project.name}`}><ArrowUpRight size={20} /></a>
             </motion.article>)}
