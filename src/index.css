@@ -53,3 +53,37 @@ button{font:inherit}
 @media(max-width:680px){.section-wrap,.topbar{width:min(100% - 36px,540px)}.topbar{height:70px}.mobile-menu{display:block;z-index:7}.nav{display:none;position:absolute;top:62px;left:0;right:0;padding:18px;background:#15121e;border:1px solid #373044;border-radius:10px;flex-direction:column;align-items:stretch;gap:0}.nav-open{display:flex}.nav a{padding:12px}.nav-cta{justify-content:center;margin-top:7px}.hero{padding:72px 0 75px;grid-template-columns:1fr;min-height:auto}.hero h1{font-size:67px;letter-spacing:-4px}.hero-visual{height:420px;margin-top:30px}.portrait-frame{width:270px;height:350px}.float-card-top{right:0;top:45px}.float-card-bottom{left:0;bottom:40px}.scroll-cue{bottom:0}.content-section{padding-top:85px}.section-heading{margin-bottom:28px}.section-heading h2,.contact-content h2{letter-spacing:-1.4px}.about-grid{grid-template-columns:1fr}.about-main{padding:25px}.about-side{grid-template-columns:1fr 1fr}.skills-grid{gap:9px}.skill-card{padding:16px;min-height:205px}.project-card{grid-template-columns:28px 1fr;gap:10px;padding:20px 16px}.project-link{grid-column:2;grid-row:1;justify-self:end}.project-heading{align-items:flex-start;flex-direction:column;gap:0;padding-right:35px}.project-heading h3{font-size:19px}.education-card{padding:18px;gap:12px}.education-info h3{font-size:15px}.education-score{padding-left:15px}.contact-panel{grid-template-columns:1fr;padding:30px 22px;gap:28px}.contact-section{padding-top:85px;padding-bottom:55px}.footer{flex-wrap:wrap;padding:20px 0}.footer>span{order:3;width:100%}}
 @media(max-width:390px){.hero h1{font-size:57px}.hero-actions .button{width:100%}.skills-grid{grid-template-columns:1fr}.skill-card{min-height:0}.hero-visual{transform:scale(.92);margin-left:-10px;margin-right:-10px}.about-side{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+/* Mobile Projects Layout */
+@media (max-width: 600px) {
+  .projects-list {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    max-width: 100%;
+    padding: 18px;
+    gap: 14px;
+    box-sizing: border-box;
+  }
+
+  .project-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .project-content p {
+    width: 100%;
+    overflow-wrap: break-word;
+  }
+
+  .project-card .flex.flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 8px;
+  }
+}
